@@ -4,10 +4,10 @@ import { ONGOING_PROJECTS } from "@/lib/projects";
 import type { TerminalData } from "@/lib/terminal/types";
 
 const data: TerminalData = {
-  about: ABOUT,
-  skills: SKILLS,
-  projects: ONGOING_PROJECTS,
-  contact: CONTACT_LINKS,
+	about: ABOUT,
+	skills: SKILLS,
+	projects: ONGOING_PROJECTS,
+	contact: CONTACT_LINKS,
 };
 
 const payload = JSON.stringify(data).replace(/</g, "\\u003c");

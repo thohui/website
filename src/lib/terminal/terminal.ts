@@ -265,7 +265,9 @@ export class Terminal {
 			this.history.length,
 		);
 		this.cursor = next;
-		this.setValue(next === this.history.length ? this.draft : this.history[next]!);
+		this.setValue(
+			next === this.history.length ? this.draft : this.history[next]!,
+		);
 	}
 
 	private complete(): void {

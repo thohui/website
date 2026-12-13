@@ -15,8 +15,26 @@ const LOGO = [
 ];
 
 const PALETTE = [
-	["#3b4048", "#c17b6b", "#7cc47c", "#d0b46a", "#6f9bd1", "#a98bc7", "#6fb8c0", "#b8bcc2"],
-	["#5c6370", "#e08a76", "#9bd99b", "#e6cd85", "#8ab4e8", "#c3a6e0", "#8fd2da", "#dcdfe4"],
+	[
+		"#3b4048",
+		"#c17b6b",
+		"#7cc47c",
+		"#d0b46a",
+		"#6f9bd1",
+		"#a98bc7",
+		"#6fb8c0",
+		"#b8bcc2",
+	],
+	[
+		"#5c6370",
+		"#e08a76",
+		"#9bd99b",
+		"#e6cd85",
+		"#8ab4e8",
+		"#c3a6e0",
+		"#8fd2da",
+		"#dcdfe4",
+	],
 ];
 
 function uptime(): string {
@@ -247,7 +265,9 @@ export const COMMANDS: CommandMap = {
 		description: "nice try",
 		hidden: true,
 		run(ctx) {
-			ctx.print("visitor is not in the sudoers file.", { className: "t-error" });
+			ctx.print("visitor is not in the sudoers file.", {
+				className: "t-error",
+			});
 			ctx.print("This incident has been reported.", { className: "t-dim" });
 		},
 	},

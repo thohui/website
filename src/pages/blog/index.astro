@@ -4,8 +4,8 @@ import { formatDate } from "@/lib/date";
 import { getCollection } from "astro:content";
 
 const posts = (await getCollection("blog"))
-  .filter((post) => !post.data?.hidden)
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+	.filter((post) => !post.data?.hidden)
+	.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
 
 <Layout>

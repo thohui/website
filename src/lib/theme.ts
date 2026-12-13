@@ -10,9 +10,9 @@ export function getTheme() {
 		return "dark";
 	}
 	return value;
-};
+}
 
 export function setTheme(theme: Theme) {
 	localStorage.setItem(THEME_KEY, theme);
 	root.setAttribute("data-theme", theme);
-};
+}
